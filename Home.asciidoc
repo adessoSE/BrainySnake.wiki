@@ -7,6 +7,6 @@ Links to the documentation
 = Development
 
 == Project Organisation
-* link:development/organisation/project_organisation[Overview]
+* link:./development/organisation/project_organisation.adoc[Overview]
 
 = Contacts
