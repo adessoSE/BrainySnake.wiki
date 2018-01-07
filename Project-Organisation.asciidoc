@@ -7,15 +7,15 @@ We will focus on an easy and agile development process. This process includes th
 .Steps
 . *Planning*
     .. *Conception* +
-        ... Form your ideas and add them to the link:ideas.adoc[ideas file]
+        ... Form your ideas and add them to the link:ideas[ideas file]
     .. *Define tasks*
-        ... Define one or more concrete tasks from one link:ideas.adoc[idea] and add them to the link:backlog.adoc[backlog]
+        ... Define one or more concrete tasks from one link:ideas[idea] and add them to the link:backlog[backlog]
         ... Define Epic
     .. *Define Sprint*
         ... Prioritize tasks
         ... Add dependencies to other tasks
         ... Join tasks to stories (optional)
-        ... Add tasks to the link:actual_sprint.adoc[actual sprint]
+        ... Add tasks to the link:actual_sprint[actual sprint]
 . *Development*
 . *Review*
 . *Release*
@@ -28,7 +28,7 @@ We will focus on an easy and agile development process. This process includes th
     .. Cleanup
         ... move old documentation
         ... move actual sprint to sprints folder
-        ... copy unfinished tasks to link:actual_sprint.adoc[actual sprint]
+        ... copy unfinished tasks to link:actual_sprint[actual sprint]
     .. Twitter 
     .. *_Restart_*
 
