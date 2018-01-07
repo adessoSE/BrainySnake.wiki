@@ -1,10 +1,12 @@
+image:img/BrainySnake_Headline.png[BrainySnake Headline]
 
 
-
-Welcome to the BrainySnake wiki!
-
-
+= Documentation
+Links to the documentation
 
 = Development
 
 == Project Organisation
+* link:development/organisation/project_organisation.asc[Overview]
+
+= Contacts

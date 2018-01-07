@@ -1,0 +1,21 @@
+Ideas
+-----
+actual version = *0.9*    (17.11 Do!Hack) +
+next version = *1.0*  (18.01 <fancy_name>) +
+
+.Ideas for the next the sprint 1.0
+[options="header,footer"]
+|=======================
+|Id                 | Short description         | topic         | depends on    | assign   | accepted by | description
+|Idea_1.0_001       | create your own snake     | induction     | - 	        | Studies  | FTK         |
+|Idea_1.0_002       | document your snake       | induction     | Idea_1.0_001  | Studies  | FTK         |
+|Idea_1.0_003       | unittest your snake       | induction     | Idea_1.0_001  | Studies  | FTK         |
+|Idea_1.0_004       | document the snake api   | induction     | Idea_1.0_003  | Studies  | FTK         | Javadoc for the shared Gradle module
+|=======================
+
+
+.Ideas for the next the sprint 1.1
+[options="header,footer"]
+|=======================
+|Id                 | Short description         | topic         | depends on    | assign   | accepted by | description
+|=======================
