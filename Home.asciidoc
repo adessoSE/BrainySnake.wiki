@@ -7,6 +7,6 @@ Links to the documentation
 = Development
 
 == Project Organisation
-* link:wiki/development/organisation/project_organisation.adoc[Overview]
+* link:wiki/development/organisation/project_organisation.asciidoc[Overview]
 
 = Contacts
