@@ -1,16 +1,16 @@
 image:img/BrainySnake_Headline.png[BrainySnake Headline]
 
 
-= Documentation
+# Documentation
 Links to the documentation
 
-= Development
+# Development
 
 ### Using the Logger
 1. Insert `private static final Logger LOGGER = LoggerFactory.getLogger(`*KlassenName*`.class.getName()); `
 2. Nutze LOGGER.info("Bla Bla") oder LOGGER.error("Yoho") usw.
 
-== Project Organisation
+## Project Organisation
 * link:wiki/Project-Organisation[Overview]
 
-= Contacts
+# Contacts
