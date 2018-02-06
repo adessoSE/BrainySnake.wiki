@@ -7,7 +7,7 @@ Links to the documentation
 = Development
 
 ### Using the Logger
-1. Insert `private static final Logger LOGGER = LoggerFactory.getLogger(`**KlassenName**`.class.getName()); `
+1. Insert `private static final Logger LOGGER = LoggerFactory.getLogger(`*KlassenName*`.class.getName()); `
 2. Nutze LOGGER.info("Bla Bla") oder LOGGER.error("Yoho") usw.
 
 == Project Organisation
