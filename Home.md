@@ -14,3 +14,7 @@ Links to the documentation
 * link:wiki/Project-Organisation[Overview]
 
 # Contacts
+
+# Sources
+## Music
+Creative Commons License: Psychedelic from www.bensound.com
