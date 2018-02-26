@@ -7,10 +7,10 @@
 		<title>BrainySnake</title>
 
 		<link rel="stylesheet" href="css/reveal.css">
-		<link rel="stylesheet" href="css/theme/black.css">
+		<link rel="stylesheet" href="css/theme/moon.css">
 
 		<!-- Theme used for syntax highlighting of code -->
-		<link rel="stylesheet" href="lib/css/zenburn.css">
+		<link rel="stylesheet" href="lib/css/solarized-dark.css">
 
 		<!-- Printing and PDF exports -->
 		<script>
@@ -25,19 +25,44 @@
 		<div class="reveal">
 			<div class="slides">
 				<section>
-					<h2>BrainySnake Hacking Challenge</h2>
-					<h3>adesso Open Source</h3>
+					<video autoplay loop muted width="900">
+						<source src="https://raw.githubusercontent.com/wiki/adessoAG/BrainySnake/video/brainySnakeHeaderIntro.mp4" type="video/mp4">
+						Your browser does not support the video tag.
+					</video>
+					
+					
+					<h2><span style="color: #17ff2e"> Hacking Challenge</span></h2>
+					<h3><span style="color: #006EC7; text-transform: lowercase">adesso</span><span style="color: #887D75">;</span>  Open Source</h3>
+
+					<aside class="notes">
+						<!-- hit 's' on your keyboard, F or fullscreen -->
+						Willkommen zur Hacking Challange
+
+					</aside>
 				</section>
 				
 				
 				<section>
 					<h2>Agenda</h2>
 					<ul>
-						<li><span style="color: rgb(74, 145, 226)">19:00 Uhr</span> Willkommen </li>
+						<li><span style="color: rgb(74, 145, 226)">19:00 Uhr</span> Welcome </li>
 						<li><span style="color: rgb(74, 145, 226)">19:15 Uhr</span> Kick Off </li>
 						<li><span style="color: rgb(74, 145, 226)">19:30 Uhr</span> Teamup </li>
-						<li><span style="color: rgb(74, 145, 226)">19:35 Uhr</span> Start Coding </li>
+						<li><span style="color: rgb(74, 145, 226)">19:35 Uhr</span> Start Hacking </li>
+						<li>...</li>
+						<li><span style="color: rgb(74, 145, 226)">22:00 Uhr</span> Stop Hacking </li>
+						<li><span style="color: rgb(74, 145, 226)">22:15 Uhr</span> Start Competition </li>
+						<li><span style="color: rgb(74, 145, 226)">22:45 Uhr</span> Final Game </li>
 					</ul>
+
+					<aside class="notes">
+						<!-- hit 's' on your keyboard -->
+						Florian: Macht Pausen nach belieben
+						Getränke und Pizza
+
+
+					</aside>
+
 				</section>
 
 				<section>
@@ -47,12 +72,29 @@
 
 				<section>
 					<h2>Gameplay</h2>
-					<!-- add GIF here -->
+					<video controls muted width="960">
+						<source src="https://raw.githubusercontent.com/wiki/adessoAG/BrainySnake/video/aufnahmeSpiel.webm" type="video/webm">
+						Your browser does not support the video tag.
+					</video>
+
+					<aside class="notes">
+						<!-- hit 's' on your keyboard -->
+						Rudi:
+
+					</aside>
+
 				</section>
 
 				<section>
-					<h2>The snake</h2>
+					<h2>The Snake</h2>
+					<img src="https://raw.githubusercontent.com/wiki/adessoAG/BrainySnake/img/snake_body_and_view.png">
 
+
+					<aside class="notes">
+						<!-- hit 's' on your keyboard -->
+						Rudi:
+
+					</aside>
 				</section>
 
 
@@ -87,6 +129,13 @@ public interface BrainySnakePlayer {
 }
 					</code>
 					</pre>
+
+					<aside class="notes">
+						<!-- hit 's' on your keyboard -->
+						Florian:
+
+					</aside>
+
 				</section>
 
 				
@@ -99,11 +148,34 @@ public interface BrainySnakePlayer {
 				<section>
 					<h2>Team</h2>
 
+					<ul>
+						<li>Tom Hombergs</li>
+						<li>Rudolf Klassen</li>
+						<li><a href="https://github.com/FlorianTim">Florian Kroschewski</a></li>
+						<!-- TODO -->
+					</ul>
+
+
+					<aside class="notes">
+						<!-- hit 's' on your keyboard -->
+						Rudi:
+
+					</aside>
 				</section>
 
 				
 				<section>
 					<h2>Setup</h2>
+
+					Windows: <pre><code class="Bash">gradlew idea</code></pre><pre><code class="Bash">gradlew run</code></pre>
+					Unix: <pre><code class="Bash">./gradlew run</code></pre>
+
+
+					<aside class="notes">
+						<!-- hit 's' on your keyboard -->
+						Rudi/Florian:
+
+					</aside>
 
 				</section>
 			</div>
