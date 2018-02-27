@@ -24,13 +24,14 @@
 	<body>
 		<div class="reveal">
 			<div class="slides">
-				<section>
+				<section data-background-video="https://raw.githubusercontent.com/wiki/adessoAG/BrainySnake/video/brainySnakeHeaderIntro.mp4" data-background-video-loop data-background-video-muted>
+					<!--
 					<video autoplay loop muted width="900">
 						<source src="https://raw.githubusercontent.com/wiki/adessoAG/BrainySnake/video/brainySnakeHeaderIntro.mp4" type="video/mp4">
 						Your browser does not support the video tag.
 					</video>
-					
-					
+					-->
+					<br><br><br><br><br><br><br><br>
 					<h2><span style="color: #17ff2e"> Hacking Challenge</span></h2>
 					<h3><span style="color: #006EC7; text-transform: lowercase">adesso</span><span style="color: #887D75">;</span>  Open Source</h3>
 
@@ -57,16 +58,11 @@
 
 					<aside class="notes">
 						<!-- hit 's' on your keyboard -->
-						Florian: Macht Pausen nach belieben
-						Getränke und Pizza
-
-
+						Florian:
+						* Teamup: Alexander und Silas smmeln eure Teamnamen ein
+						* Stop Hacking: Sendet und eure Ergebnisse per Mail oder USB Stick
+						* Macht Pausen nach belieben -> Getränke und Pizza
 					</aside>
-
-				</section>
-
-				<section>
-					<h2>About BrainySnake</h2>
 
 				</section>
 
@@ -87,7 +83,7 @@
 
 				<section>
 					<h2>The Snake</h2>
-					<img src="https://raw.githubusercontent.com/wiki/adessoAG/BrainySnake/img/snake_body_and_view.png">
+					<img src="https://raw.githubusercontent.com/wiki/adessoAG/BrainySnake/img/FOV_Example.png">
 
 
 					<aside class="notes">
@@ -149,10 +145,13 @@ public interface BrainySnakePlayer {
 					<h2>Team</h2>
 
 					<ul>
-						<li>Tom Hombergs</li>
-						<li>Rudolf Klassen</li>
+						<li><a href="https://github.com/thombergs">Tom Hombergs</a></li>
+						<li><a href="https://github.com/RudiKlassen">Rudolf Klassen</a></li>
 						<li><a href="https://github.com/FlorianTim">Florian Kroschewski</a></li>
-						<!-- TODO -->
+						<li><a href="https://github.com/FrederikSchlemmer">Frederik Schlemmer</a></li>
+						<li><a href="https://github.com/dariobraun">Dario Braun</a></li>
+						<li><a href="https://github.com/AlexanderBrockmann">Alexander Brockmann</a></li>
+						<li><a href="https://github.com/silasmahler">Silas Mahler</a></li>
 					</ul>
 
 
@@ -164,12 +163,25 @@ public interface BrainySnakePlayer {
 				</section>
 
 				
-				<section>
+				<section style="text-align: left; font-size: 25px">
 					<h2>Setup</h2>
+					Download:<br>
+					<span style="color: whitesmoke; background: black; font-family: monospace; font-size: 30px">git clone <a href="https://github.com/adessoAG/BrainySnake">https://github.com/adessoAG/BrainySnake</a></span>
+					<br><br>
+					IDE Setup:<br>
+					<span style="color: whitesmoke; background: black; font-family: monospace; font-size: 30px">gradlew idea</span> for Windows or
+					<span style="color: whitesmoke; background: black; font-family: monospace; font-size: 30px">./gradlew idea</span> for Unix
+					<br><br>
+					Start the Game:<br>
+					<span style="color: whitesmoke; background: black; font-family: monospace; font-size: 30px">gradlew run</span> for Windows or
+					<span style="color: whitesmoke; background: black; font-family: monospace; font-size: 30px">./gradlew run</span> for Unix
+					<br><br>
+					Debug:<br>
+					<span style="color: whitesmoke; background: black; font-family: monospace; font-size: 30px">gradlew run --debug-jvm</span>  for Windows or <br>
+					<span style="color: whitesmoke; background: black; font-family: monospace; font-size: 30px">./gradlew run --debug-jvm</span>  for Unix
+					<br><br>
 
-					Windows: <pre><code class="Bash">gradlew idea</code></pre><pre><code class="Bash">gradlew run</code></pre>
-					Unix: <pre><code class="Bash">./gradlew run</code></pre>
-
+					Send your Snakes: <a style="font-size: 30px" href="mailto:brainysnakejugdo@gmail.com ">brainysnakejugdo@gmail.com</a>
 
 					<aside class="notes">
 						<!-- hit 's' on your keyboard -->
